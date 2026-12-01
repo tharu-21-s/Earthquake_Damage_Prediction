@@ -1,0 +1,18 @@
+{
+    "project_name": "Earthquake Damage Prediction",
+    "selected_model": "Tuned XGBoost",
+    "accuracy": 0.737917538036492,
+    "macro_precision": 0.7279377250311309,
+    "macro_recall": 0.6531713143326029,
+    "macro_f1_score": 0.6810219554400091,
+    "weighted_f1_score": 0.7314056193686981,
+    "balanced_accuracy": 0.6531713143326029,
+    "grade_3_precision": 0.7598122866894198,
+    "grade_3_recall": 0.6125888557670259,
+    "random_state": 42,
+    "target_classes": [
+        1,
+        2,
+        3
+    ]
+}
